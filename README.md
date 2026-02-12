@@ -1,0 +1,3 @@
+- We are going to hav a contract controlled by a DAO
+- Every transaction that the DAO sends has to be voted on
+- We will use ERC20 tokens for voting (bad model)
